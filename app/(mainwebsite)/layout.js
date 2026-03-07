@@ -1,3 +1,4 @@
+
 import Link from "next/link";
 import Image from "next/image";
 import "../globals.css";
@@ -39,11 +40,16 @@ export default function RootLayout({ children }) {
                                 <label htmlFor="input-group-1" className="sr-only">Your Email</label>
                                 <Link
                                     href="/login"
-                                    className="inline-block px-6 py-2 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-colors duration-300 mr-10"
+                                    className="inline-block px-6 py-2 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-colors duration-300 mr-15"
                                 >
                                     Login
                                 </Link>
-
+                                <Link
+                                    href="/cart"
+                                    className="inline-block px-6 py-2 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-colors duration-300 mr-10">
+                                 cart
+   
+                                </Link>
                                 <div className="relative hidden md:block">
                                     <div className="absolute inset-y-0 start-0 flex items-center ps-3 pointer-events-none">
                                         <svg className="w-4 h-4 text-body" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width={24} height={24} fill="none" viewBox="0 0 24 24"><path stroke="currentColor" strokeLinecap="round" strokeWidth={2} d="m21 21-3.5-3.5M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z" /></svg>

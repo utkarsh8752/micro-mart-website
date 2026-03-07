@@ -5,8 +5,8 @@ import { useRouter } from "next/navigation";
 import Link from "next/link";
 
 export default function Login() {
-  const router = useRouter();
   const [email, setEmail] = useState("");
+  const router = useRouter();
   const [password, setPassword] = useState("");
 
   const handleLogin = (e) => {
@@ -57,3 +57,4 @@ export default function Login() {
     </div>
   );
 }
+  

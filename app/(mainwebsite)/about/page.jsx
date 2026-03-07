@@ -34,7 +34,7 @@ export default function About() {
 
         <div className="flex justify-center">
           <Image
-            src="/about.png"
+            src="/download.jpg"
             alt="About MicroMart"
             width={350}
             height={350}
@@ -83,9 +83,9 @@ export default function About() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
             
             {[
-              { name: "Shahrukh Khan", img: "/testimonial-1.jpg" },
-              { name: "Sunil Grover", img: "/testimonial-2.jpg" },
-              { name: "Akshay Kumar", img: "/testimonial-3.jpg" },
+              { name: "Shahrukh Khan", img: "/sahrukhkhan.jpg" },
+              { name: "Sunil Grover", img: "/sunilgrover.webp" },
+              { name: "Akshay Kumar", img: "/akshay.webp" },
             ].map((item, index) => (
               <div
                 key={index}

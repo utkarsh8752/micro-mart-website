@@ -16,7 +16,11 @@ export default function Shop() {
                         <p className="text-lg py-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.</p>
                         <div className="flex items-center justify-center gap-4">
                             <Link href='/shop/product-1' className="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded"> <FontAwesomeIcon icon={faEye} /> View Product</Link>
-                            <button className="bg-red-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded"> <FontAwesomeIcon icon={faCartPlus} /> Add to Cart</button>
+                            {/* <button className="bg-red-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded"> <FontAwesomeIcon icon={faCartPlus} /> Add to Cart</button> */}
+                            <Link href="/cart"
+  className="bg-red-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded"
+>
+  <FontAwesomeIcon icon={faCartPlus} /> Add to Cart</Link>
                         </div>
                     </div>
                     <div className="rounded-lg shadow-md">

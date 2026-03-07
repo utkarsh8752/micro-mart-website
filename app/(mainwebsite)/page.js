@@ -3,11 +3,11 @@ import Image from "next/image";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faEye, faCartPlus } from "@fortawesome/free-solid-svg-icons";
 
-export default function Home() {
+export default function Home() { 
   return (
     <>
       <div className="container-fluid">
-        <Image src="/hero-section.jpg" alt="Flowbite Logo" sizes="100vw" objectFit="cover" width={5000} height={5000} />
+        <Image src="/hero-section1.jpg" alt="Flowbite Logo" sizes="100vw" objectFit="cover" width={5000} height={5000} />
       </div>
       <section>
         <div className="container mx-auto text-center py-10">
@@ -72,7 +72,8 @@ export default function Home() {
               <p className="text-lg py-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.</p>
             </div>
             <div className="rounded-lg shadow-md flex flex-col items-center justify-center">
-              <Image src="/akshay.webp" alt="Testimonial 2" width={150} height={100} className=" rounded-full" />
+              <Image src="/akshay.webp" alt="Testimonial 2" width={150} height={150} className=" rounded-full" />
+
               <h2 className="text-2xl font-bold text-center pt-2 text-blue-500">Akshay Kumar</h2>
               <p className="text-lg py-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.</p>
             </div>
